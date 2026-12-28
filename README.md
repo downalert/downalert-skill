@@ -34,7 +34,7 @@ The repository root is the skill folder itself, so copy the cloned folder to the
 
 ### OpenClaw and ClawHub
 
-Install from ClawHub once published:
+Install from ClawHub:
 
 ```bash
 clawhub install downalert
